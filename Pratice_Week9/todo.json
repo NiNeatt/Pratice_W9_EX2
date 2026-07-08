@@ -1,0 +1,7 @@
+{
+  "todos": {
+    "1": { "title": "Buy groceries", "completed": false },
+    "2": { "title": "Finish Flutter homework", "completed": true },
+    "3": { "title": "Call the dentist", "completed": false }
+  }
+}
